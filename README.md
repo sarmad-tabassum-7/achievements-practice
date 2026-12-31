@@ -8,3 +8,8 @@ This repository is a safe place to practice opening issues, creating branches, a
 ---
 
 Maintained by Sarmad Tabassum while learning Git and GitHub workflows.
+
+## Contributors / Achievements Practice
+
+This repo is for GitHub achievements practice, and Quickdraw, YOLO and Pull Shark badges were earned here.
+
