@@ -13,3 +13,16 @@ Maintained by Sarmad Tabassum while learning Git and GitHub workflows.
 
 This repo is for GitHub achievements practice, and Quickdraw, YOLO and Pull Shark badges were earned here.
 
+
+## Achievements Progress
+
+- Quickdraw — earned
+- YOLO — earned
+- Pull Shark — earned
+- Pair Extraordinaire — in progress
+- Galaxy Brain — in progress
+
+
+
+
+
